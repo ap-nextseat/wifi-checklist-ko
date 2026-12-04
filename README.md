@@ -192,6 +192,7 @@
 - [ ] 집 인터넷 요금제 속도(500M, 1G 등)보다 공유기 유선 포트가 빠른가?
 - [ ] 와이파이 6 이상인가? 6E·7이 꼭 필요한가? → [와이파이 6, 6E, 7 차이](https://ap-nextseat.blogspot.com/2026/11/wifi-6-6e-7-difference.html)
 - [ ] 집이 넓거나 층이 나뉘면 메시를 고려했나? → [메시 vs 증폭기](https://ap-nextseat.blogspot.com/2026/11/mesh-wifi-vs-extender.html)
+- [ ] 공유기를 한 대 더 붙일 계획이면 브리지(AP) 모드로 쓸 수 있는가? → [이중 NAT와 브리지·AP 모드](https://ap-nextseat.blogspot.com/2026/12/bridge-mode-double-nat.html)
 - [ ] 회사·학교 와이파이는 구조가 다르다는 것도 알아 두기 → [무선 컨트롤러와 AP 구조](https://ap-nextseat.blogspot.com/2026/11/wireless-controller-ap.html)
 
 ---
