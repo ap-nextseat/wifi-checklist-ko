@@ -193,6 +193,7 @@
 - [ ] 와이파이 이름 숨기기·MAC 필터링만 믿고 있지 않다 → [정말 보안에 도움이 될까](https://ap-nextseat.blogspot.com/2026/11/hide-ssid-mac-filtering.html)
 - [ ] 공유기 설정을 AI에게 맡길 때 관리자 비밀번호를 알려주지 않는다 → [AI한테 공유기 맡겨도 될까](https://ap-nextseat.blogspot.com/2026/11/ai-router-settings-safety.html)
 - [ ] 카페·공항 와이파이에서는 이름이 비슷한 가짜를 조심한다 → [이블 트윈 구별법](https://ap-nextseat.blogspot.com/2026/10/blog-post_297.html) · [공용 와이파이 보안 수칙](https://ap-nextseat.blogspot.com/2026/10/blog-post_293.html)
+- [ ] 아이폰에서 우리 집 와이파이에 '보안 취약' 경고가 뜨지 않는가? 뜨면 보안 방식을 WPA3 개인형이나 WPA2/WPA3 전환형, 안 되면 WPA2 개인형(AES)으로 → [아이폰 와이파이 '보안 취약' 경고 뜰 때](https://ap-nextseat.blogspot.com/2026/12/iphone-wifi-weak-security.html)
 
 ## 13. 공유기 고를 때 체크리스트
 
